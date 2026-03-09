@@ -1,0 +1,565 @@
+ 
+
+
+
+*{
+  margin:0;
+  padding: 0;
+ box-sizing: border-box;
+ }
+
+ body{
+  font-family: 'open sans',serif;
+  }
+
+
+  h1,h2,h3{
+    font-family:'oswald',serif;
+    color:#333;
+  }
+
+  
+  .container{
+  max-width: 1200px;
+  margin:auto;
+
+  }
+  .text-primary{
+    color:#c7a17a;
+  }
+  .heading{
+    text-align: center;
+  }
+  
+  
+
+ 
+
+ ul{
+  list-style: none;
+ }
+
+ a{
+  text-decoration: none;
+ }
+
+ #header{
+  position:fixed;
+  background-color: #fff;
+  width: 100%;
+  border-bottom:1px solid #ccc;
+  z-index: 1000;
+
+ }
+ #header .navbar{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin:auto;
+  height: 90px;
+  padding: 0 20px;
+ 
+
+ }
+ 
+ #header  .navbar .logo{
+  display:flex;
+  align-items:center;
+  
+ 
+
+ }
+ #header  .navbar .logo img{
+  width: 150px;
+  height:auto;
+  }
+
+ 
+  
+ #header .navbar ul{
+  display: flex;
+  align-items: center;
+  gap:30px;
+
+ }
+ #header .navbar ul li a {
+  color:#333;
+  font-size: 18px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+
+ }
+ 
+ #header .navbar ul li a:hover{
+  color:#c7a17a;
+ }
+
+ #home {
+  background: url(home-bg.png) center no-repeat;
+  background-size:cover;
+  background-position: center;
+  background-color: #f1f1f1;
+  padding-top: 90px;
+ }
+ #home  .home-content{
+  display:grid;
+  grid-template-columns: repeat(2,1fr);
+  min-height: 100vh;
+  gap: 3rem;
+  align-items: center;
+ }
+ #home  .home-content .content-text h3{
+  font-size: 24px;
+  font-weight: 400;
+ } 
+ #home  .home-content .content-text h1{
+font-size: 70px;
+margin:20px 0;
+line-height:1.2;
+ }
+  #home  .home-content .content-text p{
+  font-size: 18px;
+  line-height: 1.5;
+ } 
+ #home  .home-content .content-text .btn{
+display: inline-block;
+margin-top:2rem;
+background-color: #c7a17a;
+color:#fff;
+padding:15px 25px;
+border-radius: 30px;
+transition: all 0.3s ease;
+ }
+ #home  .home-content .content-text .btn:hover{
+  background-color: #333;
+  transform: translateY(-3px);
+ }
+
+ 
+
+ #home  .home-content .content-text .btn i{
+  margin-left: 5px;
+
+ }
+
+
+ #home .home-content img{
+  display: block;
+  width:100%;
+  max-width:450px;
+  height:auto;
+  
+ }
+ 
+ #about{
+  padding:6rem 0;
+
+ }
+ #about  .row{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap:2rem;
+  align-items: center;
+
+}
+#about  .row img{
+  width:100%;
+  max-width:450px;
+  height:auto;
+}
+
+
+#about  .row .about-content h2{
+  text-transform: uppercase;
+  font-size: 28px;
+  margin-bottom:10px;
+
+}
+#about   .row  .about-content  p{
+ line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+
+
+#about   .row  .about-content  .item{
+  margin: 2rem 0;
+
+}
+
+#about  .row .about-content .item h3{
+  margin-bottom:5px;
+}
+
+
+
+
+/* ===== Menu Section ===== */
+#menu {
+  background-color: #ccc;
+  padding: 6rem 0;
+  font-family: Arial, sans-serif;
+}
+#menu .heading{
+  margin-bottom: 3rem;
+  padding-top: 2rem;
+}
+
+/* ===== Row Grid ===== */
+#menu .row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5rem;
+}
+
+/* خلي كل item من الأعمدة المختلفة يكون جزء من نفس grid */
+#menu .row .col {
+  display: contents;
+}
+
+/* ===== Item Box ===== */
+#menu .row .col .item {
+  position: relative; /* عشان الصورة تتحرك برا */
+  display: flex;
+  align-items: center;
+  padding: 20px 20px 20px 80px; /* مساحة للصورة */
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  min-height: 120px; /* يخلي كل العناصر بنفس الطول */
+  overflow: visible; /* الصورة تبان برا */
+  gap: 20px;
+}
+
+/* ===== Item Image ===== */
+#menu .row .col .item img {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  left: -50px; /* نصف الصورة برا */
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* ===== Item Details ===== */
+#menu .row .col .item .details {
+  flex: 1; /* ياخد المساحة بين الصورة والسعر */
+}
+
+#menu .row .col .item .details h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+#menu .row .col .item .details p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ===== Item Price ===== */
+#menu .row .col .item .price {
+  border-left: 1px solid #eee;
+  padding-left: 20px;
+  display: flex;
+  align-items: center;
+}
+
+#menu .row .col .item .price p {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+/* ===== Testimonials Section ===== */
+#testimonials {
+  background-color: #fff;
+  padding: 6rem 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== Heading ===== */
+#testimonials .heading h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 4rem;
+}
+
+/* ===== Row Grid ===== */
+#testimonials .row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  align-items: stretch; /* الكروت كلها نفس الطول */
+}
+
+/* ===== Testimonial Item ===== */
+#testimonials .row .item {
+  position: relative; /* عشان الصورة تتحرك */
+  background-color: #ccc;
+  text-align: center;
+  padding: 40px 20px 20px; /* مساحة أعلى أصغر → نص قريب من الصورة */
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1); /* ظل الكارت */
+  min-height: 280px; /* يخلي كل الكروت نفس الطول */
+  transition: transform 0.3s, box-shadow 0.3s;
+  overflow: visible;
+}
+
+/* ===== Hover Effect ===== */
+#testimonials .row .item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== الصورة نص برا نص جوه ===== */
+#testimonials .row .item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+  position: absolute;
+  top: -40px; /* نص الصورة برا */
+  left: 50%; /* توسيط الصورة أفقياً */
+  transform: translateX(-50%);
+}
+
+/* ===== اسم الشخص ===== */
+#testimonials .row .item h3 {
+  margin-top: 20px; /* قللنا المسافة تحت الصورة */
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #333;
+}
+
+/* ===== نص التقييم ===== */
+#testimonials .row .item p {
+  line-height: 1.6;
+  font-size: 14px;
+  color: black;
+  margin-top: 10px;
+  padding: 0 15px;
+}
+
+
+
+#contact{
+  padding:6rem 0;
+  background-color: #ccc;
+}
+#contact  .row{
+display:grid;
+grid-template-columns:2fr 1.4fr;
+margin-top:2rem;
+}
+
+#contact  .row .contact-content{
+  background-color: #fff;
+  padding:2.5rem;
+}
+#contact  .row  .contact-content h3{
+font-size: 25px;
+text-transform: uppercase;
+font-weight: 500;
+}
+
+#contact  .row  .contact-content form input,
+#contact  .row  .contact-content form textarea
+{
+
+display:block;
+width:100%;
+margin: 15px 0;
+padding: 15px;
+border: 1px solid #ccc;
+}
+#contact  .row  .contact-content form .btn-submit{
+background-color: black;
+width: 100%;
+color:white;
+padding: 20px;
+text-transform: uppercase;
+cursor: pointer;
+border:none;
+transition: all 0,3s ease;
+}
+#contact  .row  .contact-content form .btn-submit:hover{
+  background-color: #c7a17a;
+}
+
+#contact  .map{
+height:100%;
+}
+
+#contact .map iframe {
+  width: 100%;
+  height:100%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  }
+
+#footer  .footer-top{
+  padding:6rem 0;
+  background: url(footer-bg.png);
+  color:#fff;
+}
+#footer .footer-top .row{
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr  ;
+  gap:3rem;
+}
+#footer .footer-top  .row  .col  h3{
+color:#fff;
+margin-bottom: 15px;
+}
+#footer .footer-top  .row  .col p{
+  width:400px;
+  line-height: 1.6;
+}
+#footer .footer-top  .row  .col ul li{
+  margin:10px 0;
+}
+#footer .footer-top  .row  .col ul li i{
+  margin-right: 10px;
+}
+#footer .footer-top  .row  .col ul li a {
+  color:#fff;
+}
+#footer .copyright{
+  background-color: #333;
+  padding:30px  0 ;
+  text-align: center;
+  color: #fff;
+}
+#footer  .copyright p{
+  font-weight: 500;
+}
+#footer  .copyright p a {
+  color: #fff;
+  transition: all 0.3s ease;
+}
+#footer  .copyright p a:hover{
+  color:#c7a17a;
+}
+
+
+
+
+/* ========= للشاشات أصغر من 992px (تابلت) ========= */
+@media (max-width: 992px) {
+  /* تقليل الفواصل بين العناصر */
+  #home .home-content {
+    gap: 2rem;
+  }
+
+  #about .row,
+  #menu .row,
+  #testimonials .row,
+  #contact .row {
+    gap: 1.5rem;
+  }
+
+  /* نصوص أصغر بعض الشيء */
+  #home .home-content .content-text h1 {
+    font-size: 60px;
+  }
+  #home .home-content .content-text p,
+  #about .row .about-content p,
+  #menu .row .col .item .details p,
+  #testimonials .row .item p {
+    font-size: 18px;
+  }
+}
+
+/* ========= للشاشات أصغر من 768px (موبايل) ========= */
+@media (max-width: 768px) {
+  /* تحويل كل الأعمدة لعمود واحد */
+  #home .home-content,
+  #about .row,
+  #menu .row,
+  #testimonials .row,
+  #contact .row {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  /* الصور تصغر وتكون في النص */
+  #home .home-content img,
+  #about .row img,
+  #menu .row .item img,
+  #testimonials .row .item img {
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  /* تكبير/تصغير النصوص للموبايل */
+  #home .home-content .content-text h1 {
+    font-size: 50px;
+    text-align: center;
+  }
+  #home .home-content .content-text p,
+  #about .row .about-content p,
+  #menu .row .col .item .details p,
+  #testimonials .row .item p {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  /* تعديل النافبار للموبايل */
+  #header .navbar ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  /* تعديل روابط النافبار individual items لو محتاج */
+  #header .navbar ul li a {
+    font-size: 16px;
+    text-align: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+ 
